@@ -2,12 +2,9 @@ package io.will.embabelpoc;
 
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.shell.command.annotation.Command;
-import org.springframework.shell.command.annotation.EnableCommand;
 import org.springframework.shell.command.annotation.Option;
 
 @SpringBootApplication
-@Command
-@EnableCommand(EmbabelPocApplication.class)
 public class EmbabelPocApplication {
     public static void main(String[] args) {
         org.springframework.boot.SpringApplication.run(EmbabelPocApplication.class, args);
