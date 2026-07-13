@@ -1,0 +1,18 @@
+embabel:
+  agent:
+    platform:
+      models:
+        openai:
+          custom:
+            api-key: ${DASHSCOPE_API_KEY}
+            base-url: https://dashscope.aliyuncs.com/compatible-mode
+            models: qwen3.6-flash,deepseek-v4-flash,qwen3.7-max,qwen3.6-27b
+      ranking:
+        llm: qwen3.6-27b
+      llm-operations:
+        prompts:
+          generate-examples-by-default: false
+  models:
+    default-llm: qwen3.6-flash
+    default-embedding-model: text-embedding-v3
+
