@@ -11,7 +11,7 @@ public record Greeting() {
     public void sayHi(
             @Option(shortNames = {'n'},
                     longNames = {"name"},
-                    defaultValue = "World",
+                    defaultValue = "Embabel",
                     description = "the name of the person to greet")
             String name
     ) {
